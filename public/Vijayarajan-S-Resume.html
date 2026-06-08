@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vijayarajan S Resume</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #f3f6fb;
+        color: #101828;
+      }
+
+      main {
+        width: min(900px, calc(100% - 32px));
+        margin: 32px auto;
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 24px;
+        box-shadow: 0 18px 48px rgba(15, 23, 42, 0.12);
+      }
+
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        border-bottom: 1px solid #d8e2f0;
+        padding-bottom: 24px;
+      }
+
+      .kicker {
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        font-size: 12px;
+        color: #2563eb;
+        margin-bottom: 10px;
+      }
+
+      .title {
+        font-size: 20px;
+        color: #0f172a;
+        margin-top: 8px;
+      }
+
+      section {
+        padding-top: 28px;
+      }
+
+      section h2 {
+        font-size: 14px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #2563eb;
+        margin-bottom: 14px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+        line-height: 1.7;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .entry {
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        padding: 18px;
+      }
+
+      .muted {
+        color: #475467;
+        line-height: 1.7;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+        }
+
+        main {
+          box-shadow: none;
+          margin: 0;
+          width: 100%;
+          border-radius: 0;
+        }
+      }
+
+      @media (max-width: 700px) {
+        main {
+          padding: 24px;
+        }
+
+        .header,
+        .grid {
+          grid-template-columns: 1fr;
+          display: grid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <div>
+          <p class="kicker">Resume</p>
+          <h1>Vijayarajan S</h1>
+          <p class="title">Data &amp; AI Engineer</p>
+        </div>
+        <div class="muted">
+          <p>vijayjaga0007@gmail.com</p>
+          <p>github.com/Vijayarajan-S</p>
+          <p>linkedin.com/in/vijayarajan-s</p>
+        </div>
+      </div>
+
+      <section>
+        <h2>Summary</h2>
+        <p class="muted">
+          Data &amp; AI Engineer focused on real-time data platforms, ETL pipelines, KPI reporting, and GenAI applications. Experienced across Kafka-based ingestion, Medallion Architecture, BI delivery, RAG systems, and cloud-oriented analytics workflows.
+        </p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="grid">
+          <div class="entry">
+            <strong>Digitsthra Creative Analytics</strong>
+            <p class="muted">Data Engineer / Analyst | 2023 - Present</p>
+            <ul>
+              <li>Built Kafka-based streaming pipelines for real-time ingestion.</li>
+              <li>Designed Medallion Architecture for governed analytics layers.</li>
+              <li>Delivered 15+ Power BI and Superset dashboards.</li>
+              <li>Integrated Azure OpenAI GPT-4o for automated insights.</li>
+            </ul>
+          </div>
+          <div class="entry">
+            <strong>Digitsthra Creative Analytics</strong>
+            <p class="muted">Data Science Intern | 2023</p>
+            <ul>
+              <li>Processed 100K+ records across analytics workflows.</li>
+              <li>Built KPI dashboards and anomaly detection systems.</li>
+              <li>Developed predictive analytics solutions.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="grid">
+          <div class="entry">
+            <strong>Fleet Telemetry Analytics Platform</strong>
+            <p class="muted">Kafka, PySpark, ClickHouse, Airflow, Power BI</p>
+          </div>
+          <div class="entry">
+            <strong>Research Paper Chatbot</strong>
+            <p class="muted">LangChain, Pinecone, HuggingFace, Streamlit</p>
+          </div>
+          <div class="entry">
+            <strong>Brand Event Detection System</strong>
+            <p class="muted">GroundingDINO, EasyOCR, PostgreSQL, Pinecone</p>
+          </div>
+          <div class="entry">
+            <strong>AI Fleet Analytics Copilot</strong>
+            <p class="muted">Azure OpenAI, LangChain, Python</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <p class="muted">
+          Apache Kafka, Apache Airflow, PySpark, ETL / ELT, Medallion Architecture, Data Warehousing, Python, SQL, Java, ClickHouse, PostgreSQL, MySQL, Power BI, Apache Superset, LangChain, Azure OpenAI, GPT-4o, RAG, Pinecone, HuggingFace, AWS, Docker, GitHub, REST APIs.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
